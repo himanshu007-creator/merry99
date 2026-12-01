@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "platform": "web",
+  "framework": "next",
+  "packageManager": "npm",
+  "sourceDirectory": ".",
+  "assets": "public/generative-icons",
+  "descriptors": "generative-icons",
+  "publicPath": "/generative-icons",
+  "defaults": {
+    "color": "#008c76",
+    "style": "outline",
+    "weight": 2,
+    "motion": "light"
+  },
+  "local": {
+    "source": "generative-icons/icons",
+    "license": "UNLICENSED"
+  },
+  "skills": [
+    ".claude/skills",
+    ".agents/skills"
+  ]
+}
