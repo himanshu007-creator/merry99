@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generator": "generative-icons@0.1.2",
+  "icons": {},
+  "files": {
+    ".claude/skills/generative-icons/SKILL.md": "14e95967a75c1daf9d7fbab0e7e81494c76a99abb8c77d11dcc325eed9a844a8",
+    ".claude/skills/generative-icons/references/authoring-v2.md": "06c8acf716eed7d8885f78af4c48370f3fc019ce78be3a19f57ea3bfc30049d9",
+    ".claude/skills/generative-icons/references/authoring.md": "e0b0e5dbf0499ec2d2d732154dbf2e41bd433dbe2ef4eda7e06393952abbb623",
+    ".claude/skills/generative-icons/references/craft.md": "df6c17776c883433288cbe6f30796ae23868da0c786f0d2847c996cf7ca79962",
+    ".claude/skills/generative-icons/references/design-principles.md": "aef5998fdc7a8bab0ae4824de8fc40697ccd9a07bc23e27da42f2f2f2543c1d5",
+    ".claude/skills/generative-icons/references/motion-principles.md": "67f22feda7d1345ff35228adb669bf096db99cdad97c873f8de3f79f72a28cf7",
+    ".claude/skills/generative-icons/references/motion-system.md": "579e532ccb3bfaf8a648305bf13e52f9bc4dc20c7e8566a8af789e590aff5f61",
+    ".claude/skills/generative-icons/references/polish-review.md": "e000d9f0c2b81966096b38d45e8b62182f5ff372f84e9b7889a7cc20b05f37b3",
+    ".claude/skills/generative-icons/references/review.md": "3e66d0d2cc5a5266e24dd7de1111fccd57f7e002626b0519aa8863dec3e8c8bf",
+    ".claude/skills/generative-icons/references/runtime.md": "dbaf7d60fb8b6868b2224e6e0e278bf8d8ffcca4f43d81df98033168b7025223",
+    ".agents/skills/generative-icons/SKILL.md": "14e95967a75c1daf9d7fbab0e7e81494c76a99abb8c77d11dcc325eed9a844a8",
+    ".agents/skills/generative-icons/references/authoring-v2.md": "06c8acf716eed7d8885f78af4c48370f3fc019ce78be3a19f57ea3bfc30049d9",
+    ".agents/skills/generative-icons/references/authoring.md": "e0b0e5dbf0499ec2d2d732154dbf2e41bd433dbe2ef4eda7e06393952abbb623",
+    ".agents/skills/generative-icons/references/craft.md": "df6c17776c883433288cbe6f30796ae23868da0c786f0d2847c996cf7ca79962",
+    ".agents/skills/generative-icons/references/design-principles.md": "aef5998fdc7a8bab0ae4824de8fc40697ccd9a07bc23e27da42f2f2f2543c1d5",
+    ".agents/skills/generative-icons/references/motion-principles.md": "67f22feda7d1345ff35228adb669bf096db99cdad97c873f8de3f79f72a28cf7",
+    ".agents/skills/generative-icons/references/motion-system.md": "579e532ccb3bfaf8a648305bf13e52f9bc4dc20c7e8566a8af789e590aff5f61",
+    ".agents/skills/generative-icons/references/polish-review.md": "e000d9f0c2b81966096b38d45e8b62182f5ff372f84e9b7889a7cc20b05f37b3",
+    ".agents/skills/generative-icons/references/review.md": "3e66d0d2cc5a5266e24dd7de1111fccd57f7e002626b0519aa8863dec3e8c8bf",
+    ".agents/skills/generative-icons/references/runtime.md": "dbaf7d60fb8b6868b2224e6e0e278bf8d8ffcca4f43d81df98033168b7025223",
+    "generative-icons/library/ai-authoring.mjs": "4a0617c0e8bc443c01edfcba87bdf4c399e80ced0376912777cc8476b1d2c664",
+    "generative-icons/library/direction.mjs": "2f32403dcf96eba37de9f32d2ae4328aaa94b3bccabbad5066cd851cf052de07",
+    "generative-icons/library/drawing.mjs": "15a80b73dd5bccdd3735e6d01b76f1d88fee5b6a4c0a9ee130bf4b6e9b8e5e93",
+    "generative-icons/library/family-contract.json": "9af3f28a6506bd0036721b0351bb60cf682fe1a09a74a7814c30df2cc7aa1a9b",
+    ".generative-icons/.gitignore": "3703e2882690c9d5de88ea6c694fa9f8a44f65313a39ff1cc686a9f4988c6dfc"
+  }
+}
