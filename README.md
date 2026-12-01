@@ -6,8 +6,7 @@
 
 **An ugly Christmas sweater with fifteen jokes about the year AI broke everything — annotated, wearable, and sendable.**
 
-<!-- Swap the href below for the Vercel URL once it is live. -->
-[![Live demo](https://img.shields.io/badge/live-merry99-ff2e88?style=for-the-badge&labelColor=07040e)](https://github.com/himanshu007-creator/merry99)
+[![Live demo](https://img.shields.io/badge/live-merry99.vercel.app-ff2e88?style=for-the-badge&labelColor=07040e)](https://merry99.vercel.app/)
 [![Deck the Pixels 2026](https://img.shields.io/badge/Deck_the_Pixels-2026-b6ff2e?style=for-the-badge&labelColor=07040e)](https://deckthepixels.devpost.com/)
 [![Checks](https://img.shields.io/badge/checks-46_passing-ffc219?style=for-the-badge&labelColor=07040e)](#scripts)
 
@@ -18,8 +17,11 @@
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-on--device-07040e?style=flat-square&logo=google)](https://ai.google.dev/edge/mediapipe)
 [![Zero uploads](https://img.shields.io/badge/uploads-zero-b6ff2e?style=flat-square&labelColor=07040e)](#the-face-cutout)
 [![No backend](https://img.shields.io/badge/backend-none-b6ff2e?style=flat-square&labelColor=07040e)](#the-postcard-is-a-link)
+[![Made in Photoshop](https://img.shields.io/badge/made_in-Photoshop-07040e?style=flat-square&logo=adobephotoshop&logoColor=31A8FF)](https://photoshop.adobe.com/id/urn:aaid:sc:AP:7cbc7de9-c3d6-42e1-8f43-198bcbff1bf3)
 
-[Source](https://github.com/himanshu007-creator/merry99) · by [Himanshu](https://github.com/himanshu007-creator)
+**[Open the site →](https://merry99.vercel.app/)**
+
+[Source](https://github.com/himanshu007-creator/merry99) · [The sweater in Photoshop](https://photoshop.adobe.com/id/urn:aaid:sc:AP:7cbc7de9-c3d6-42e1-8f43-198bcbff1bf3) · by [Himanshu](https://github.com/himanshu007-creator)
 
 </div>
 
@@ -34,6 +36,9 @@ photobooth that grafts your face onto the knitwear, and a Christmas radio.
 Everything runs in the browser. **No account, no backend, no uploads** — face
 detection and background removal happen on-device, and no photograph ever
 leaves your machine.
+
+**Live:** [merry99.vercel.app](https://merry99.vercel.app/)
+**The garment:** [built in Photoshop](https://photoshop.adobe.com/id/urn:aaid:sc:AP:7cbc7de9-c3d6-42e1-8f43-198bcbff1bf3) — generative fill, section by section, over two runs
 
 ```bash
 npm install
@@ -218,4 +223,6 @@ one is modelled on · [Radio Browser](https://www.radio-browser.info/) for the
 stations · [SomaFM](https://somafm.com/) for playing them ·
 [Generative Icons](https://generativeicons.com/) by LottieFiles for the
 animated icons · [Nano Banana](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana)
-for drawing half the garment.
+for drawing half the garment, inside
+[Adobe Photoshop](https://photoshop.adobe.com/id/urn:aaid:sc:AP:7cbc7de9-c3d6-42e1-8f43-198bcbff1bf3) ·
+[Tripo3D](https://www.tripo3d.ai/) for turning the flat-lay into a scan.
